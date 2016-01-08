@@ -6,6 +6,8 @@ http://inchoo.net/magento/custom-shipping-method-in-magento/ (and code at: https
 
 http://www.sitepoint.com/magento-install-upgrade-data-scripts-explained/
 
+http://devdocs.magento.com/guides/m1x/magefordev/mage-for-dev-6.html
+
 http://www.pierrefay.com/magento-model-database-tutorial-54
 
 http://alanstorm.com/magento_admin_hello_world_revisited
